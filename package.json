@@ -1,0 +1,16 @@
+{
+  "name": "yume-otome",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "dev": "vite",
+    "preview": "vite preview",
+    "type-check": "vue-tsc --noEmit",
+    "build": "npm run type-check && vite build",
+    "test": "node --experimental-strip-types --test tests/story.test.mjs"
+  },
+  "dependencies": { "vue": "3.5.39", "vue-router": "5.2.0" },
+  "devDependencies": { "@vitejs/plugin-vue": "6.0.8", "typescript": "5.9.3", "vite": "7.3.6", "vue-tsc": "3.3.7" }
+}
