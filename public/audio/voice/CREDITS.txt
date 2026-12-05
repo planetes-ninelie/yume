@@ -1,0 +1,12 @@
+《梦亦妄生》前三章人物合成配音
+
+86 句对白使用 Qwen3-TTS 在本地生成。四套基础声线由 VoiceDesign 原创合成，再使用 Base 参考克隆保持角色声线一致；未使用真人录音。
+
+生成模型：
+https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit
+https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-1.7B-Base-4bit
+
+推理工具：MLX Audio
+https://github.com/Blaizzy/mlx-audio
+
+渲染脚本与固定参考音频：scripts/audio/

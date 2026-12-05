@@ -31,8 +31,18 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Test story branches and save data
+      - name: Test story branches, saves and audio assets
         run: npm test
 
       - name: Type-check and build
         run: npm run build
+        env:
+          VITE_BASE_URL: /yume/
+
+      - name: Install browser engines
+        run: npx playwright install --with-deps chromium webkit
+
+      - name: Test audio playback on Chromium and WebKit
+        run: npm run test:audio-browser
+        env:
+          VITE_BASE_URL: /yume/

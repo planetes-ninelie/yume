@@ -1,3 +1,4 @@
+import type { MusicCue } from './data/sound.ts'
 import type { Actor, Place } from './data/media.ts'
 
 export interface Option { id: string; text: string; next: string }
@@ -16,6 +17,7 @@ export interface Passage {
   chapter: 1 | 2 | 3
   section: string
   place: Place
+  musicCue?: MusicCue
   beats: (Beat | string)[]
   next?: Link
 }

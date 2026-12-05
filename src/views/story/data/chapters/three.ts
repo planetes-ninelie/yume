@@ -79,18 +79,18 @@ export const third: Passage[] = [
     say('princess', 1, '走快点，首功该吃头一个玉露团。'),
     '她往前跑了两步，又回来拉住了我的手。',
   ], next: 'morning' },
-  { ...dawn, id: 'morning', place: 'palace', beats: [
+  { ...dawn, id: 'morning', musicCue: 'night', place: 'palace', beats: [
     '我回到琇坤宫时，灯芯已经结了一朵小小的花。',
   ], next: { decision: 'night', routes: { people: 'report-witness', letter: 'report-seal' } } },
-  { ...dawn, id: 'report-witness', place: 'palace', beats: [
+  { ...dawn, id: 'report-witness', musicCue: 'night', place: 'palace', beats: [
     '娘亲接过沾着米粒的白帖，将它和昨日收到的调令并排放好。',
     say('queen', 0, '两张都是真的宫纸，有人趁黄昏收帖的时候，换走了原来那张。'),
   ], next: 'doubt' },
-  { ...dawn, id: 'report-seal', place: 'palace', beats: [
+  { ...dawn, id: 'report-seal', musicCue: 'night', place: 'palace', beats: [
     '娘亲把那半张残令移到迎使座次的缺口边，两道纸纹丝丝合拢。',
     say('queen', 0, '这枚印出自宫中，换帖的人能碰到我的书案。'),
   ], next: 'doubt' },
-  { ...dawn, id: 'doubt', place: 'palace', beats: [
+  { ...dawn, id: 'doubt', musicCue: 'dream', place: 'palace', beats: [
     say('queen', 1, '余下的天亮再查，先把手伸出来给娘暖暖。'),
     '我摊开手，那个西字只剩一点淡墨了。',
     '窗外送来真正的晨钟，第三声也带着那个熟悉的、碎开的小尾巴。',

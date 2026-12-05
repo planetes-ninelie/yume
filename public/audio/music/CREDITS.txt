@@ -1,0 +1,22 @@
+《梦亦妄生》六首游戏配乐
+梦亦妄生、扬枝烽烟、晚修之后、掌心玉露、半朵舜华、西门灯影
+
+乐器渲染程序与单音采样沿用《安谧与提艾》，旋律为《梦亦妄生》重新编写。
+旋律、配器、音色建模与混音为本游戏制作。以下单音录音经截取、调音、移调、弯音及混音，用于本地配乐。
+
+古琴 — “Guqin-open-strings”, RafaelCaro
+https://freesound.org/people/RafaelCaro/sounds/176266/
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+古筝 — “GUZHENG - instrument- Single Note - Sound”, nanliu_music
+https://freesound.org/people/nanliu_music/sounds/847157/
+CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+洞箫 — “Morphagene flute reel”, JamieWilson1112
+https://freesound.org/people/JamieWilson1112/sounds/427845/
+CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+竹笛、钢琴、琵琶及堂鼓采用合成音色。

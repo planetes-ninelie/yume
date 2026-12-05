@@ -3,14 +3,27 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22.12.0" },
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "scripts": {
     "dev": "vite",
     "preview": "vite preview",
     "type-check": "vue-tsc --noEmit",
     "build": "npm run type-check && vite build",
-    "test": "node --experimental-strip-types --test tests/story.test.mjs"
+    "test": "node --experimental-strip-types --test tests/story.test.mjs && npm run audio:check",
+    "audio:check": "node --experimental-strip-types scripts/audio/check.mjs",
+    "test:audio-browser": "node --experimental-strip-types tests/audio-browser.mjs"
   },
-  "dependencies": { "vue": "3.5.39", "vue-router": "5.2.0" },
-  "devDependencies": { "@vitejs/plugin-vue": "6.0.8", "typescript": "5.9.3", "vite": "7.3.6", "vue-tsc": "3.3.7" }
+  "dependencies": {
+    "vue": "3.5.39",
+    "vue-router": "5.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.0.8",
+    "playwright": "1.58.2",
+    "typescript": "5.9.3",
+    "vite": "7.3.6",
+    "vue-tsc": "3.3.7"
+  }
 }

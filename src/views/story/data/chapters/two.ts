@@ -11,7 +11,7 @@ export const second: Passage[] = [
     say('maid', 0, '过了好几年啦，他来的那天我记得真切，那时殿下还够不着西门的门环呢。'),
     '阿酿比画了一下我的旧身高，我试着想象那个先我一步长大的枝枝。',
   ], next: 'order' },
-  { ...chapter, id: 'order', place: 'palace', beats: [
+  { ...chapter, id: 'order', musicCue: 'night', place: 'palace', beats: [
     '第二日午后，娘亲坐在窗下核对迎使的座次，顺手把最末一颗玉露团推到了案边。',
     say('queen', 1, '回来得正好，替娘吃掉它，省得太医念叨。'),
     '我刚咬下一口，一封盖着朱印的门帖从纸堆里滑到脚下。',
@@ -36,7 +36,7 @@ export const second: Passage[] = [
     say('prince', 1, '这里没有结冰的河，先欠你半桩约。'),
     '我把最圆的一颗塞回他手里，他剥得很慢，嘴角却一直扬着。',
   ], next: 'who' },
-  { ...lantern, id: 'who', place: 'garden', beats: [
+  { ...lantern, id: 'who', musicCue: 'night', place: 'garden', beats: [
     '远处传来关市的梆子，我的胃忽然缩紧，梦里那道城门也是这个颜色。',
     '廊另一头，阿酿提着灯笼等我，尉迟纵也顺着我的目光看向西边。',
     { kind: 'choice', decision: 'confide', text: '天快黑了，我得让一个人知道我在担心什么。', options: [
@@ -44,7 +44,7 @@ export const second: Passage[] = [
       { id: 'register', text: '托阿酿回宫求一份名册', next: 'old-register' },
     ] },
   ] },
-  { ...lantern, id: 'old-map', place: 'garden', beats: [
+  { ...lantern, id: 'old-map', musicCue: 'night', place: 'garden', beats: [
     say('princess', 2, '我梦见西门出了事，想亲眼看一眼那里的百姓。'),
     '说到梦里的白马时我停了停，总觉得当着他提另一个人的名字，有点奇怪。',
     say('prince', 2, '你在梦里走得出去吗？'),
@@ -54,7 +54,7 @@ export const second: Passage[] = [
     say('prince', 1, '带上它，三更前我在石阶下等你。'),
     '他仔细折了两道，把纸图放进我摊开的手心。',
   ], next: 'ink' },
-  { ...lantern, id: 'old-register', place: 'palace', beats: [
+  { ...lantern, id: 'old-register', musicCue: 'night', place: 'palace', beats: [
     say('princess', 2, '阿酿，替我问娘亲借午后那本值册，我想对一对名字。'),
     say('maid', 0, '我陪殿下去，借册子总得有个人记得还。'),
     '娘亲听完没问我又做了什么怪梦，只把那份盖过印的底册卷好。',
@@ -63,7 +63,7 @@ export const second: Passage[] = [
     say('maid', 1, '我就知道娘娘舍不得她那碟玉露团。'),
     '阿酿把灯芯挑亮，说她会先到西门石阶下等我。',
   ], next: 'ink' },
-  { ...lantern, id: 'ink', place: 'palace', beats: [
+  { ...lantern, id: 'ink', musicCue: 'night', place: 'palace', beats: [
     '我在掌心写了一个小小的「西」，免得自己一觉醒来又只顾着赶早读。',
     '拉开殿门前，我回头看了一眼，窗纸上还映着娘亲坐在灯边的影子。',
     '这回我想让她知道，我出去做什么，也一定会回来。',

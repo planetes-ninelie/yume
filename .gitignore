@@ -1,3 +1,6 @@
 node_modules/
 dist/
 .DS_Store
+.audio-env/
+.audio-models/
+.audio-work/
